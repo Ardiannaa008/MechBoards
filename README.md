@@ -2,7 +2,7 @@
 
 **MechBoards** is a modern, responsive website showcasing premium mechanical keyboards. The site is designed with a sleek dark theme, vibrant accent colors, and user-friendly layout to highlight products effectively.  
 
-![MechBoards Screenshot](images/mechboards-screenshot.png)
+![MechBoards Screenshot](mechboards.png)
 
 ---
 
