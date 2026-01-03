@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MechBoards - Premium Mechanical Keyboards</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, clean font */
+            background-color: #121212; /* Deep dark grey for tech vibe */
+            color: #e0e0e0; /* Light grey text */
+            margin: 0;
+        }
+        .navbar {
+            background-color: transparent; /* Transparent background */
+            backdrop-filter: blur(10px); /* Blurry effect */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Subtle shadow for definition */
+            border-bottom: 1px solid rgba(106, 13, 173, 0.2); /* Light bluish-purple border for subtle separation */
+        }
+        .hero {
+            background: url('parabolic-rectangle.svg');
+            background-size: cover;
+            color: white;
+            padding: 150px 0;
+            text-align: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('parabolic-rectangle.svg') no-repeat center center;
+            background-size: cover;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #6a0dadb4; /* Bluish-purple accent */
+            font-weight: 600;
+        }
+        .card {
+            background-color: #1e1e1e; /* Dark card background */
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            color: #e0e0e0;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+        }
+        .card-img-top {
+            border-radius: 15px 15px 0 0;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: #6a0dad; /* Bluish-purple */
+            margin-bottom: 20px;
+        }
+        .testimonial {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
+        }
+        .footer {
+            background-color: #1e1e1e;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .btn-primary {
+            background-color: #6a0dad42;
+            border: none;
+            border-radius: 25px;
+            padding: 12px 30px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #4b0082; 
+        }
+    </style>
+</head>
+<body>
+  
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="color: #6a0dad;">MechBoards</a> 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" style="color: #6a0dad;">Home</a> 
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" style="color: #6a0dad;">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products" style="color: #6a0dad;">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" style="color: #6a0dad;">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Mechanical Keyboards Unleashed</h1>
+            <p class="lead">Experience the superior feel of mechanical switches—tactile, durable, and customizable. Perfect for work, gaming, and creative pursuits. Elevate your typing with precision and style.</p>
+            <a href="#products" class="btn btn-primary btn-lg">Explore Products</a>
+        </div>
+    </section>
+
+   
+    <section id="products" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Featured Keyboards</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="YUNZII B75 PRO.jpg" class="card-img-top" alt="YUNZII B75 PRO">
+                        <div class="card-body">
+                            <h5 class="card-title">YUNZII B75 PRO</h5>
+                            <p class="card-text">
+                                A sleek 75% keyboard with a minimalist layout, featuring white keycaps, a subtle compact design, and a modern aesthetic perfect for clean desk setups. Ideal for both productivity and casual typing.
+                            </p>
+                            
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="NuPhy Field75 HE.jpg" class="card-img-top" alt="NuPhy Field75 HE">
+                        <div class="card-body">
+                            <h5 class="card-title">NuPhy Field75 HE</h5>
+                            <p class="card-text">
+                                A compact 75% keyboard with dark keycaps and a sturdy aluminum frame. Features a clean, professional look with a slim profile, ideal for office or home setups where style meets functionality.
+                            </p>
+                            
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="Nuphy 60HE Keyboard.jpg" class="card-img-top" alt="Nuphy 60HE Keyboard">
+                        <div class="card-body">
+                            <h5 class="card-title">Nuphy 60HE</h5>
+                            <p class="card-text">
+                                A small 60% keyboard with a minimalist design, white and gray keycaps, and a compact, portable form factor. Perfect for minimalists or travelers who need a functional yet stylish keyboard.
+                            </p>
+                          
+                            <a href="#" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="section-title">Why Choose Mechanical Keyboards?</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-icon">⌨️</div>
+                    <h5>Tactile Feedback</h5>
+                    <p>Mechanical switches provide satisfying tactile feedback and audible clicks, making typing more precise and enjoyable compared to membrane keyboards.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-icon">🔋</div>
+                    <h5>Durability & Longevity</h5>
+                    <p>Built to last with switches rated for 50-100 million keystrokes, offering superior build quality and resistance to wear over time.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-icon">🎨</div>
+                    <h5>Customization</h5>
+                    <p>Hot-swappable switches, customizable keycaps, RGB lighting, and programmable keys allow for a personalized experience tailored to your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title">What People Say About Mechanical Keyboards</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial">
+                        <p>"Switching to a mechanical keyboard transformed my typing—it's so much more responsive and fun to use!"</p>
+                        <cite>- Alex M., Writer</cite>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial">
+                        <p>"The tactile feel and sound of mechanical switches keep me motivated during long coding sessions."</p>
+                        <cite>- Sam P., Developer</cite>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial">
+                        <p>"Mechanical keyboards are a game-changer for gaming—precise, durable, and customizable. I can't go back!"</p>
+                        <cite>- Taylor R., Gamer</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="contact" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control bg-secondary text-white" id="name" placeholder="Your Name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control bg-secondary text-white" id="email" placeholder="your@email.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h4>Contact Info</h4>
+                    <p>Email: mechboards@gmail.com</p>
+                    <p>Phone: 000000</p>
+                    <p>Address: Skopje, North Macedonia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 MechBoards. Built with Bootstrap.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
